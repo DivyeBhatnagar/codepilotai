@@ -47,7 +47,7 @@ export default function Features() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
-            Everything You Need, Nothing You Don't
+            Everything You Need, Nothing You Don&apos;t
           </h2>
           <p className="text-xl text-gray-500 max-w-2xl mx-auto">
             Powerful features designed to help you ship faster and win bigger

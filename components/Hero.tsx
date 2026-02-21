@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useMotionValue, useTransform } from "framer-motion";
-import { Sparkles, Zap, Rocket, Terminal, CheckCircle2 } from "lucide-react";
+import { Sparkles, Zap, Rocket, Terminal } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const terminalLines = [
@@ -16,7 +16,6 @@ export default function Hero() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [currentLine, setCurrentLine] = useState(0);
   const [displayedText, setDisplayedText] = useState("");
-  const [isTyping, setIsTyping] = useState(true);
 
   useEffect(() => {
     const handleMouseMove = (e: MouseEvent) => {
@@ -79,7 +78,7 @@ export default function Hero() {
           className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6"
         >
           <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-600 bg-[length:200%_auto] animate-gradient bg-clip-text text-transparent">
-            Everything You Need To Win
+            CodePilot AI
           </span>
         </motion.h1>
 
@@ -89,7 +88,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-lg md:text-xl text-gray-500 mb-10 max-w-2xl mx-auto leading-relaxed"
         >
-          Built by hackers, for hackers. We've automated the parts of hackathons that slow you down.
+          Built by hackers, for hackers. We&apos;ve automated the parts of hackathons that slow you down.
         </motion.p>
 
         <motion.div
